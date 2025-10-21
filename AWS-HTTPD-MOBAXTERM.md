@@ -74,6 +74,9 @@ pwd
 ```
 touch index.html
 ```
+#### To enable file edit and save and quit
+Insert: `i` , quit: `qa` , Save and Quit: `wq`
+
 #### Edit the file (you can also use nano or vim)
 
 ```
@@ -128,4 +131,7 @@ You should see:
 ```
 Hello World
 ```
+---
+Follow me on LinkedIn: [Manu HD](https://www.linkedin.com/in/manu-hd-a07090158/)
+
 
