@@ -22,16 +22,13 @@
 
 #### Enter:
 
-- Remote host: your EC2 public IP (e.g., 43.204.11.39)
+- Remote host: `your EC2 public IP (e.g., 43.204.11.39)`
 
-- Username: ec2-user
+- Username: `ec2-user`
 
-- Private key: your .pem file
+- Private key: `your .pem file`
 
-- Connect — you should see a prompt like:
-`````
-[ec2-user@ip-10-0-1-102 ~]$
-`````
+- Connect — you should see a prompt like:` [ec2-user@ip-10-0-1-102 ~]$`
 
 Once logged in, switch to root user:
 ```
