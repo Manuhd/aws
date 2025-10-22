@@ -172,18 +172,4 @@ Is the instance in a public subnet and associated with a route to an IGW? (Check
 
 - If browser shows timeout — check local firewall on instance (e.g., ufw on Ubuntu) and SG rules again.
 
-## Short AWS doc links for core actions (official)
-
-Create a VPC / subnets / routes: AWS VPC guide. 
-
-Add Internet Gateway & public route: Add internet access to a subnet. 
-
-
-Security Groups basics and web server rules. 
-
-
-Key pairs and connecting via SSH / PuTTY. 
-
-
-Elastic IP allocation and association. 
-
+---
